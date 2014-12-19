@@ -17,5 +17,10 @@ If you want to pair the powermeter automatically, follow these steps:
 * Create/edit the file `/var/lib/bluetooth/${DEVICE}/pincodes` by adding the line `${POWERSPY} ${PIN}`. The PIN is 0000 for PowerSpy v1, 1111 for the second version.
 * Restart the bluetooth service => `sudo restart bluetooth`
 
-## Getting started
+## How to use?
+
+* Get our launcher (https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.0/powerspy-scala.tgz)
+* Unzip the archive, run the script `./bin/powerspy.scala [OPTIONS] ${POWERSPY}`
+* For more details, use `./bin/powerspy.scala --help``
+* Example: `./powerspy.scala 00:0b:ce:07:1e:9b`
 
