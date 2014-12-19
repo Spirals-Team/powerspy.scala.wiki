@@ -8,7 +8,7 @@ For more support, contact us via the mailing list.
 
 #### [REQUIRED]
 
-To be able to use the PowerSpy powermeter (http://www.alciom.com/fr/produits/powerspy2-fr-fr-2.html), you need to install the `libbluetooth-dev` library on your system.
+To be able to use the [PowerSpy powermeter](http://www.alciom.com/fr/produits/powerspy2-fr-fr-2.html), you need to install the `libbluetooth-dev` library on your system.
 
 #### [OPTIONAL]
 If you want to pair the powermeter automatically, follow these steps:
@@ -19,7 +19,7 @@ If you want to pair the powermeter automatically, follow these steps:
 
 ## How to use?
 
-* Get our launcher (https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.0/powerspy-scala.tgz)
+* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.0/powerspy-scala.tgz)
 * Unzip the archive, run the script `./bin/powerspy.scala [OPTIONS] ${POWERSPY}`
 * For more details, use `./bin/powerspy.scala --help``
 * Example: `./bin/powerspy.scala 00:0b:ce:07:1e:9b`
