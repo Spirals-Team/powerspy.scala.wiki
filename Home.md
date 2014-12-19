@@ -24,3 +24,5 @@ If you want to pair the powermeter automatically, follow these steps:
 * For more details, use `./bin/powerspy-scala --help``
 * Example: `./bin/powerspy-scala 00:0b:ce:07:1e:9b`
 
+The launcher can be stopped by using the option [-t ${SECONDS}] or by using CTRL+C. 
+
