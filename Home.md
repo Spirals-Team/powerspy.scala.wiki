@@ -20,7 +20,7 @@ If you want to pair the powermeter automatically, follow these steps:
 ## How to use?
 
 ### As a program
-* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.0/powerspy-scala.tgz)
+* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.1/powerspy-scala.tgz)
 * Unzip the archive, run the script `./bin/powerspy-scala [OPTIONS] ${POWERSPY}`
 * For more details, use `./bin/powerspy-scala --help``
 * Example: `./bin/powerspy-scala 00:0b:ce:07:1e:9b`
