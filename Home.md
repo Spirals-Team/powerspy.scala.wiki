@@ -30,13 +30,13 @@ The launcher can be stopped by using the option `[-t ${SECONDS}]` or by using `C
 ### As a dependency
 
 #### With SBT
-`libraryDependencies += "fr.inria.powerspy" %% "powerspy-scala" % "1.0.0"`
+`libraryDependencies += "fr.inria.powerspy" %% "powerspy-scala" % "1.0.1"`
 
 #### With Maven
 ```
 <dependency>
   <groupId>fr.inria.powerspy</groupId>
   <artifactId>powerspy-scala_2.11</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
