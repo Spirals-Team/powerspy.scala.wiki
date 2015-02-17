@@ -20,23 +20,24 @@ If you want to pair the powermeter automatically, follow these steps:
 ## How to use?
 
 ### As a program
-* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.0.1/powerspy-scala.tgz)
-* Unzip the archive, run the script `./bin/powerspy-scala [OPTIONS] ${POWERSPY}`
-* For more details, use `./bin/powerspy-scala --help``
-* Example: `./bin/powerspy-scala 00:0b:ce:07:1e:9b`
+* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.1/powerspy-app-1.1.txz)
+* Unzip the archive, edit the configuration files in `./conf` if needed
+* Run the script `./bin/powerspy-app [OPTIONS] ${POWERSPY}`
+* For more details, use `./bin/powerspy-app --help``
+* Example: `./bin/powerspy-app 00:0b:ce:07:1e:9b`
 
 The launcher can be stopped by using the option `[-t ${SECONDS}]` or by using `CTRL+C`. 
 
-### As a dependency
+### As a dependency for using the core package
 
 #### With SBT
-`libraryDependencies += "fr.inria.powerspy" %% "powerspy-scala" % "1.0.1"`
+`libraryDependencies += "fr.inria.powerspy" % "powerspy-core_2.11" % "1.1"`
 
 #### With Maven
 ```
 <dependency>
   <groupId>fr.inria.powerspy</groupId>
-  <artifactId>powerspy-scala_2.11</artifactId>
-  <version>1.0.1</version>
+  <artifactId>powerspy-core_2.11</artifactId>
+  <version>1.1</version>
 </dependency>
 ```
