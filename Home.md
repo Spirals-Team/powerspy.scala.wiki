@@ -2,7 +2,7 @@
 
 This project works well with Linux.
 
-For more support, contact us via the mailing list.
+For more support, contact us.
 
 ## Prerequisites
 
