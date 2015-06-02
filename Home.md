@@ -20,7 +20,7 @@ If you want to pair the powermeter automatically, follow these steps:
 ## How to use?
 
 ### As a program
-* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.1/powerspy-app-1.1.txz)
+* Get our [launcher](https://github.com/Spirals-Team/powerspy.scala/releases/download/1.2/powerspy-app-1.2.tgz)
 * Unzip the archive, edit the configuration files in `./conf` if needed
 * Run the script `./bin/powerspy-app [OPTIONS] ${POWERSPY}`
 * For more details, use `./bin/powerspy-app --help``
@@ -31,13 +31,13 @@ The launcher can be stopped by using the option `[-t ${SECONDS}]` or by using `C
 ### As a dependency for using the core package
 
 #### With SBT
-`libraryDependencies += "fr.inria.powerspy" % "powerspy-core_2.11" % "1.1"`
+`libraryDependencies += "fr.inria.powerspy" % "powerspy-core_2.11" % "1.2"`
 
 #### With Maven
 ```
 <dependency>
   <groupId>fr.inria.powerspy</groupId>
   <artifactId>powerspy-core_2.11</artifactId>
-  <version>1.1</version>
+  <version>1.2</version>
 </dependency>
 ```
